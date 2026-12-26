@@ -8,6 +8,13 @@
       "tier": "purple"
     },
     {
+      "title": "Preparations for the Agent Z VTuber Debut – Retrospective",
+      "image": "/assets/imagesMemberships/videos/RT-008.webp",
+      "date": "2026-07-22",
+      "description": "The Agent Z VTuber Debut was a live stream that featured Agent Z playing Splatoon Raiders live with an audience watching initially without her knowledge. The live stream behind the scenes had to go through tons of planning and preparations, and this Retrospective aims to go over the planning process of the VTuber Model itself, going over how it was made and how agent z personally felt about live streaming and why they chose to do it.",
+      "tier": "purple"
+    },
+    {
       "title": "The Death of agent z Classics – Retrospective",
       "image": "/assets/imagesMemberships/videos/RT-007.webp",
       "date": "2026-06-03",
@@ -64,13 +71,6 @@
       "tier": "purple"
     },
     {
-      "title": "NEXT PROJECT",
-      "image": "/assets/imagesMemberships/videos/RT-008.png",
-      "date": "2026-07-22",
-      "description": "A project has been worked on internally for the past few months, and its reveal is fast approaching. Blue Tier members have been allowed an early peek into what is next for the agent z YouTube Channel. This video will be made available to Purple Tier members when the project is eventually revealed.",
-      "tier": "blue"
-    },
-    {
       "title": "Channel Logos – agent z Tutorial",
       "image": "/assets/imagesMemberships/videos/TU-002.webp",
       "date": "2026-07-13",
@@ -86,6 +86,27 @@
     }
   ],
   "posts": {
+    "2026-11": [
+      { "type": "update", "date": "2026-11-08" }
+    ],
+    "2026-10": [
+      { "type": "update", "date": "2026-10-02" },
+      { "type": "screenshot", "date": "2026-10-12" },
+      { "type": "update", "date": "2026-10-18" },
+      { "type": "screenshot", "date": "2026-10-22" }
+    ],
+    "2026-09": [
+      { "type": "update", "date": "2026-09-05" },
+      { "type": "vote", "date": "2026-09-08" },
+      { "type": "screenshot", "date": "2026-09-19" },
+      { "type": "update", "date": "2026-09-26" }
+    ],
+    "2026-08": [
+      { "type": "channel update", "date": "2026-08-07" },
+      { "type": "update", "date": "2026-08-10" },
+      { "type": "update", "date": "2026-08-13" },
+      { "type": "update", "date": "2026-08-29" }
+    ],
     "2026-07": [
       { "type": "screenshot", "date": "2026-07-01" },
       { "type": "screenshot", "date": "2026-07-03" },

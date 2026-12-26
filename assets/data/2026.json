@@ -1,5 +1,534 @@
 [
     {
+        "filename": "2026-12-25_1.png",
+        "title": "Merry Christmas 2026",
+        "date": "25 December 2026",
+        "youtube": "https://www.youtube.com/post/UgkxBr2U7F0wAva-bIHa8oYvA594KmFElzYi",
+        "twitter": "https://x.com/agentzofficial/status/2136523938012500341",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3n5j6recfe226",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent Z", "Agent X", "Agent 3", "Agent 8", "Neo Agent 3"],
+        "trivia": [
+            "This is the first Christmas render to feature Agent W, the computer entity."
+        ]
+    },
+    {
+        "filename": "2026-12-19_1.png",
+        "title": "Snowy",
+        "date": "19 December 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx_MWGHSmLQIzCfd9-Jp_91hUV2wfYPcmZ",
+        "twitter": "https://x.com/agentzofficial/status/2134272467132965058",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3n4zkt2m6q22i",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent 3", "Agent 8"],
+        "trivia": [
+            "This render was made alongside an announcement of agent z's poor health as 2026 was approaching its end, mentioning the uncertainty over any more episodes for the year."
+        ]
+    },
+    {
+        "variants": ["2026-12-06_2.png", "2026-12-06_1.png", "2026-12-06_3.png"],
+        "title": "Break Day",
+        "date": "6 December 2026",
+        "youtube": "https://www.youtube.com/watch?v=pXd32rA5VkI",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent 3", "Agent 8"],
+        "trivia": [
+            "Thumbnail for <b>Break Day</b>."
+        ]
+    },
+    {
+        "filename": "2026-11-28_1.png",
+        "title": "What to Wear?",
+        "date": "28 November 2026",
+        "youtube": "https://www.youtube.com/post/UgkxWiCMKHe5nAcxHcMxvc_KA0UgjMWOiDOX",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent 3", "Agent 8"],
+        "trivia": [
+            "This render references the episode <b>Break Day</b>."
+        ]
+    },
+    {
+        "filename": "2026-11-22_1.png",
+        "title": "Tennis",
+        "date": "22 November 2026",
+        "youtube": "https://www.youtube.com/post/Ugkxx0PIRN-zBzfbOeDk_VlXoF2WFju8v6xh",
+        "twitter": "https://x.com/agentzofficial/status/2124527753177509899",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3n2vx2za76s26",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent 8"],
+        "trivia": [
+            "This render references the episode <b>Break Day</b>."
+        ]
+    },
+    {
+        "filename": "2026-11-12_1.png",
+        "title": "The Boss's Observations",
+        "date": "12 November 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx5gaUZZkFp0rxTz_HJtpf3IJ87q1j573B",
+        "twitter": "https://x.com/agentzofficial/status/2121344796530999663",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3n27ucyvz4s2i",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent 3", "Marie"],
+        "trivia": [
+            "This render references the episode <b>Break Day</b>."
+        ]
+    },
+    {
+        "filename": "2026-11-10_1.png",
+        "title": "The Memories I Cherish",
+        "date": "10 November 2026",
+        "youtube": "https://www.youtube.com/post/UgkxIJfvZLBm-FL9c2_G2ewE1_pgZYejN9IG",
+        "twitter": "https://x.com/agentzofficial/status/2120147585491210587",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mzxkhv6c3s25",
+        "tags": ["Renders", "Splatoon Animation Renders", "Star Renders"],
+        "characters": ["Agent 3", "Agent 8"],
+        "trivia": [
+            "This render references the episode <b>Break Day</b>."
+        ]
+    },
+    {
+        "filename": "2026-11-06_1.png",
+        "title": "You're always working...",
+        "date": "6 November 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx4DY8PhdwfQOlBefx0RILokwBxlM6JLQA",
+        "twitter": "https://x.com/agentzofficial/status/2118727707362259099",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mznp7ilcm225",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent 3", "Agent 8"],
+        "trivia": [
+            "This render references the episode <b>Break Day</b>."
+        ]
+    },
+    {
+        "filename": "2026-10-31_1.png",
+        "title": "Home Intruder",
+        "date": "31 October 2026",
+        "youtube": "https://www.youtube.com/watch?v=Z_vCB6OBtjo",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "Thumbnail for <b>Home Intruder</b>."
+        ]
+    },
+    {
+        "filename": "2026-10-28_1.png",
+        "title": "Cornered",
+        "date": "28 October 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx4DY8PhdwfQOlBefx0RILokwBxlM6JLQA",
+        "twitter": "https://x.com/agentzofficial/status/2115444269012148234",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3myww5bhbcc27",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render references the episode <b>Home Intruder</b>."
+        ]
+    },
+    {
+        "filename": "2026-10-26_1.png",
+        "title": "There's someone here.",
+        "date": "26 October 2026",
+        "youtube": "https://www.youtube.com/post/UgkxT8-NuU-hRIJZl5OxvfQ69UlVHjEARqfw",
+        "twitter": "https://x.com/agentzofficial/status/2114719193493049543",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3myrv5gckp222",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent Z", "Agent 8"],
+        "trivia": [
+            "This render references the episode <b>Home Intruder</b>."
+        ]
+    },
+    {
+        "filename": "2026-10-24_1.png",
+        "title": "Is there anyone here with us right now?",
+        "date": "24 October 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx2yO6AVc54JhlPT352bXQNpPOuUqKcR6Z",
+        "twitter": "https://x.com/agentzofficial/status/2114004732192891024",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mymwiaqydk2z",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent Z", "Agent 3", "Agent 8", "Neo Agent 3"],
+        "trivia": [
+            "This render references the episode <b>Home Intruder</b>."
+        ]
+    },
+    {
+        "variants": ["2026-10-17_2.png", "2026-10-17_1.png", "2026-10-17_3.png"],
+        "title": "PIZZA TIME",
+        "date": "17 October 2026",
+        "youtube": "https://www.youtube.com/watch?v=ityfN8uRv5o",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Neo Agent 3"],
+        "trivia": [
+            "Thumbnail for <b>PIZZA TIME</b>."
+        ]
+    },
+    {
+        "filename": "2026-10-16_1.png",
+        "title": "Agent Z on a Halloween Night!",
+        "date": "16 October 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx9EbaJqlO_FusxCsabPOBhs_tuSzKGyJQ",
+        "twitter": "https://x.com/agentzofficial/status/2116575355360440759",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mz6rbxnfek25",
+        "tags": ["Renders", "Star Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was made to ask the audience which horror games they would want to see on agent z LIVE for Halloween.",
+            "Agent Z wears a witch hat, referencing her team selection for Splatoween, being Team Wizard in Wizard vs. Knight vs. Ninja.",
+            "The pumpkins have rabbit faces referencing Agent Z's Geometry Dash icons.",
+            "The Boo references Agent Z's team selection for Splatoween, being Team Ghosts in Zombie vs. Skeleton vs. Ghost.",
+            "The spiderweb can be seen as a reference to <b>The SPIDER</b> episode."
+        ]
+    },
+    {
+        "filename": "2026-10-15_1.png",
+        "title": "Sharing a Drink!",
+        "date": "15 October 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx3XUV5CkcxWp9SDS5tgrYjSPFbub7l_1l",
+        "twitter": "https://x.com/agentzofficial/status/2110728641860850040",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mxw6cf6yqc2g",
+        "tags": ["Renders", "Splatoon Animation Renders", "Star Renders"],
+        "characters": ["Agent Z", "Agent X"],
+        "trivia": [
+            "This render references the episode <b>Pizza Delivery</b>."
+        ]
+    },
+    {
+        "filename": "2026-10-10_1.png",
+        "title": "Pizzaaaa!",
+        "date": "10 October 2026",
+        "youtube": "https://www.youtube.com/post/UgkxUQWak7CExJvBztesoQMenGKK_wVFA2a2",
+        "twitter": "https://x.com/agentzofficial/status/2109654855484866954",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mxoqmxnsrs2f",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent 3", "Neo Agent 3"],
+        "trivia": [
+            "This render references the episode <b>Pizza Delivery</b>."
+        ]
+    },
+    {
+        "filename": "2026-10-03_1.png",
+        "title": "Same-Day Delivery",
+        "date": "3 October 2026",
+        "youtube": "https://www.youtube.com/post/UgkxPSrsD_qIlyuEvc8SAw2gW5FjjayKrTfG",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Neo Agent 3"],
+        "trivia": [
+            "This render references the episode <b>Pizza Delivery</b>."
+        ]
+    },
+    {
+        "variants": ["2026-09-30_13.png", "2026-09-30_14.png", "2026-09-30_15.png"],
+        "title": "Power Trip – End",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders", "Star Renders"],
+        "characters": ["Agent Z", "Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>.",
+            "Each variant appears in the end credits, featuring all of Agent Z and Agent X's official outfits up to the end of the Story Arc.",
+            "It features their Young outfits seen in flashbacks, their Legacy outfit seen from 2023 to 2024, and their current official outfits following the end of the Power Trip Story Arc."
+        ]
+    },
+    {
+        "variants": ["2026-09-30_12.png", "2026-09-30_11.png"],
+        "title": "Painbrush",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>.",
+            "The render on the stage is unused. It was intended on referencing the fact that the scene takes place in an auditorium.",
+            "The setting being Scorch Gorge is still a reference to the fact that the backdrop in the auditorium is Scorch Gorge, in both the 2026 movie remaster and the original 2023 episode."
+        ]
+    },
+    {
+        "filename": "2026-09-30_10.png",
+        "title": "Kraken Roller (2026)",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>.",
+            "While only having slight similarities, this render is a reference to a render made in 2023, with the posing primarily being the same."
+        ]
+    },
+    {
+        "filename": "2026-09-30_9.png",
+        "title": "Heavy Splatling",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "filename": "2026-09-30_8.png",
+        "title": "Big Swig Roller Express",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "filename": "2026-09-30_7.png",
+        "title": "Tri-Slosher Nouveau",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "filename": "2026-09-30_6.png",
+        "title": "Splatana Wiper Deco (2026)",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>.",
+            "This render references a render also made back in 2023, though with a less sinsiter setting."
+        ]
+    },
+    {
+        "filename": "2026-09-30_5.png",
+        "title": "REEF-LUX 450",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "filename": "2026-09-30_4.png",
+        "title": "Tri-Stringer",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "variants": ["2026-09-30_1.png", "2026-09-30_2.png", "2026-09-30_3.png"],
+        "title": "Power Trip Story Arc – Full Movie",
+        "date": "30 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=qxArOvLA-yg",
+        "tags": ["Renders"],
+        "characters": ["Agent Z", "Agent X", "Agent 3", "Agent 8"],
+        "trivia": [
+            "Thumbnail for the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "filename": "2026-09-28_1.png",
+        "title": "Splatana Stamper",
+        "date": "28 September 2026",
+        "youtube": "https://www.youtube.com/post/UgkxTCUYRKYn7lihRa_yENRR4iISvE-AIu-s",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "variants": ["2026-09-20_1.png", "2026-09-20_2.png"],
+        "title": "Undercover Brella",
+        "date": "20 September 2026",
+        "youtube": "https://www.youtube.com/post/Ugkxb1rQTKtU2d0h7oPqkWKKz-RRm3mYXvSD",
+        "tags": ["Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>.",
+            "The render was posted publicly prior to the movie's release, but was zoomed in.",
+            "This render was also shared in full through agent z YouTube Memberships prior."
+        ]
+    },
+    {
+        "variants": ["2026-09-18_1.png", "2026-09-18_2.png"],
+        "title": "Splat Dualies (2026)",
+        "date": "18 September 2026",
+        "youtube": "https://www.youtube.com/post/UgkxZtMwCUwnn67oTJLFOkVRoP6lPxi8JRr5",
+        "twitter": "https://x.com/agentzofficial/status/2100965352746405948",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mvsh6vqnck2k",
+        "tags": ["Renders", "Star Renders"],
+        "characters": ["Agent X"],
+        "trivia": [
+            "This render references a render made back in 2023, also titled 'Splat Dualies'.",
+            "This render appears in the <b>Power Trip Story Arc – Full Movie</b>."
+        ]
+    },
+    {
+        "filename": "2026-09-16_1.png",
+        "title": "The Two Destinies",
+        "date": "16 September 2026",
+        "youtube": "https://www.youtube.com/post/UgkxVKsC67HmzPykrs6-7OOVy22yfp8nVp1B",
+        "twitter": "https://x.com/agentzofficial/status/2100244776264327591",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mvnh6grpxc24",
+        "tags": ["Renders", "Star Renders"],
+        "characters": ["Agent Z", "Agent X"],
+        "trivia": [
+            "This render was made to celebrate the 3 year anniversary of the Power Trip Story Arc and by extension, the start of the Splatoon Animations series.",
+            "This render features Agent Z and Agent X in all of their past official outfits, including their Legacy outfit from 2023 to 2024 and their Young outfits used in several flashbacks during the Power Trip Story Arc."
+        ]
+    },
+    {
+        "filename": "2026-09-09_1.png",
+        "title": "Forever Friends",
+        "date": "9 September 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx4AhSNilydmXIvmotGg2S5dP4rSQf8BRv",
+        "twitter": "https://x.com/agentzofficial/status/2097746533299155341",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mv44gt6vrs2p",
+        "tags": ["Renders", "Star Renders"],
+        "characters": ["Agent Z", "Agent X"],
+        "trivia": [
+            "This render was made to celebrate the 3 year anniversary of the Power Trip Story Arc and by extension, the start of the Splatoon Animations series.",
+            "This render features Agent Z and Agent X in all of their past official outfits, including their Legacy outfit from 2023 to 2024 and their Young outfits used in several flashbacks during the Power Trip Story Arc."
+        ]
+    },
+    {
+        "filename": "2026-09-01_1.png",
+        "title": "WORDLE",
+        "date": "1 September 2026",
+        "youtube": "https://www.youtube.com/watch?v=_TSzawB_eUw",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent Z", "Agent X"],
+        "trivia": [
+            "This render was made to ask the audience if they would join Agent Z in playing Mario Kart World, which would be the first game Agent Z plays on agent z LIVE that isn't from the Splatoon franchise."
+        ]
+    },
+    {
+        "filename": "2026-08-28_1.png",
+        "title": "Play Mario Kart World with me?",
+        "date": "28 August 2026",
+        "youtube": "https://www.youtube.com/post/Ugkxkr3_tQf7_hznK9TrM-IJF8fY7k_7N1Ti",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was made to ask the audience if they would join Agent Z in playing Mario Kart World, which would be the first game Agent Z plays on agent z LIVE that isn't from the Splatoon franchise."
+        ]
+    },
+    {
+        "filename": "2026-08-21_1.png",
+        "title": "Calculating the Grids",
+        "date": "21 August 2026",
+        "youtube": "https://www.youtube.com/post/Ugkx4WwE0q5k64EwexzdZQx4V8xyiiY0Np-X",
+        "twitter": "https://x.com/agentzofficial/status/2090825770759590134",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mtm3qai3tk2r",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent Z", "Agent X"],
+        "trivia": [
+            "This render references the episode <b>WORDLE</b>.",
+            "This render was made due to a one week delay of the episode."
+        ]
+    },
+    {
+        "filename": "2026-08-15_1.png",
+        "title": "Confusing Words",
+        "date": "15 August 2026",
+        "youtube": "https://www.youtube.com/post/UgkxTj8bLSPC1go0fiC53aKfR0FhwC9CQksw",
+        "twitter": "https://x.com/agentzofficial/status/2089703458182169079",
+        "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mteck65sns2h",
+        "tags": ["Renders", "Splatoon Animation Renders"],
+        "characters": ["Agent X", "Agent 8", "Neo Agent 3"],
+        "trivia": [
+            "This render references the episode <b>WORDLE</b>."
+        ]
+    },
+    {
+        "filename": "2026-08-10_1.png",
+        "title": "Agent Z VTuber Debut",
+        "date": "10 August 2026",
+        "youtube": "https://www.youtube.com/watch?v=yauhWQthM2E",
+        "tags": ["Other"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "Thumbnail for the Agent Z VTuber Debut."
+        ]
+    },
+    {
+        "variants": ["2026-08-09_1.png", "2026-08-09_2.png"],
+        "title": "Agent Z VTuber Debut – 1 Day",
+        "date": "9 August 2026",
+        "youtube": "https://www.youtube.com/post/UgkxLkeX_iOh4yvMv2aLfhH9QqibA_cn4Aso",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was part of the countdown towards the Agent Z VTuber Debut.",
+            "This render specifically references a pose from Mario Kart World."
+        ]
+    },
+    {
+        "variants": ["2026-08-08_1.png", "2026-08-08_2.png"],
+        "title": "Agent Z VTuber Debut – 2 Days",
+        "date": "8 August 2026",
+        "youtube": "https://www.youtube.com/post/Ugkxo10Kiou3zc36tX9iadx_U2r7FJST7eMw",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was part of the countdown towards the Agent Z VTuber Debut.",
+            "This render specifically references a pose from Super Mario Maker 2."
+        ]
+    },
+    {
+        "variants": ["2026-08-07_1.png", "2026-08-07_2.png"],
+        "title": "Agent Z VTuber Debut – 3 Days",
+        "date": "7 August 2026",
+        "youtube": "https://www.youtube.com/post/UgkxWqT_KVUYjmFzEiDGSj5W750OD-lZQ05D",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was part of the countdown towards the Agent Z VTuber Debut.",
+            "This render specifically references Splatoon 3 with the posing and the Sploosh-O-Matic, Agent Z's main weapon."
+        ]
+    },
+    {
+        "variants": ["2026-08-06_1.png", "2026-08-06_2.png"],
+        "title": "Agent Z VTuber Debut – 4 Days",
+        "date": "6 August 2026",
+        "youtube": "https://www.youtube.com/post/UgkxaIPyKRvHw-2foGsK_8Htmu4fbOXgYgyL",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was part of the countdown towards the Agent Z VTuber Debut.",
+            "This render specifically references Minecraft with the diamond axe and Splatoon Raiders with the pose Agent Z makes."
+        ]
+    },
+    {
+        "variants": ["2026-08-05_1.png", "2026-08-05_2.png"],
+        "title": "Agent Z VTuber Debut – 5 Days",
+        "date": "5 August 2026",
+        "youtube": "https://www.youtube.com/post/UgkxnStQESIcxP0vDrAmXUfFD_xijhYnnCCq",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was part of the countdown towards the Agent Z VTuber Debut.",
+            "This render specifically references the fact that most games Agent Z will play on agent z LIVE will be from the Nintendo Switch 2, with the joycons detached as controllers."
+        ]
+    },
+    {
+        "variants": ["2026-08-04_1.png", "2026-08-04_2.png"],
+        "title": "Agent Z VTuber Debut – 6 Days",
+        "date": "4 August 2026",
+        "youtube": "https://www.youtube.com/post/Ugkxak9DDHjyKW78KyCbF9yu6GwM-Oz5JVZs",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This render was part of the countdown towards the Agent Z VTuber Debut.",
+            "This render specifically references the fact that most games Agent Z will play on agent z LIVE will be from the Nintendo Switch 2."
+        ]
+    },
+    {
         "filename": "2026-08-01_1.png",
         "title": "Broken Console",
         "date": "1 August 2026",
@@ -30,7 +559,7 @@
         "youtube": "https://www.youtube.com/post/Ugkxk2NKjJ3YKzew_3vPFNBRYKmIX-6QDT2A",
         "twitter": "https://x.com/agentzofficial/status/2081802728691691529",
         "bluesky": "https://bsky.app/profile/agentzofficial.bsky.social/post/3mrni7xnibc2h",
-        "tags": ["Renders", "Splatoon Animation Renders"],
+        "tags": ["Renders", "Splatoon Animation Renders", "Star Renders"],
         "characters": ["Agent Z", "Agent X", "Agent 3", "Agent 8", "Neo Agent 3"],
         "trivia": [
             "It is implied that Agent 8 makes the subscriber special cake. In this render, it is mainly shown by Agent 8 being beside the cake alongside Agent Z.",
@@ -478,6 +1007,19 @@
         "characters": ["Agent 3"],
         "trivia": [
             "This render references the episode <a href=\"/about/cooking-together/\">Cooking Together</a>."
+        ]
+    },
+    {
+        "filename": "2026-02-01_4.png",
+        "title": "agent z 2026 (YouTube)",
+        "date": "1 February 2026",
+        "youtube": "https://www.youtube.com/channel/UCckiRC_lSdnTFr0494xum4Q",
+        "tags": ["Renders"],
+        "characters": ["Agent Z"],
+        "trivia": [
+            "This logo and channel icon began use following the release of the episode <b>Cooking Together</b>, the first episode in 2026.",
+            "The logo is a higher resolution version of the original 2023 logo using several line and shape tools and antialiasing.",
+            "The coloring for the background was made brighter compared to the 2023 version to make the icon appear more vibrant."
         ]
     },
     {

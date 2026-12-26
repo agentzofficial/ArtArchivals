@@ -1,0 +1,54 @@
+{
+  "agentzlive": [
+    {
+      "id": "STR-002",
+      "title": "The FINAL BOSS of Splatoon Raiders...",
+      "series": "agent z LIVE",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-08-13_1.webp",
+          "label": "Thumbnail"
+        }
+      ],
+      "date": "13 August 2026",
+      "numberLabel": "Video Number",
+      "number": "2",
+      "runtime": "2:17:50",
+      "credits": [
+        "Creator – agent z",
+        "VTuber Model – kana_illus"
+      ],
+      "trivia": [
+        "This live stream introduces alerts being announced in the live stream itself, such as Super Chats and memberships. However, the audio is bugged and doesn't play.",
+        "This live stream also introduces a new starting screen, ending screenm, and chat being visible in gameplay itself.",
+        "This is the first live stream to feature Agent Z's room in a sunset setting.",
+        "Agent Z accidentally swears at 1:57:16.",
+        "Another swear word is mistaken to be heard at 46:26, but Agent Z is actually saying 'Oh, the ship!', but due to Agent Z saying it really fast and with surprise, it sounds like a swear."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=yauhWQthM2E"
+    },
+    {
+      "id": "STR-001",
+      "title": "AGENT Z VTUBER DEBUT",
+      "series": "agent z LIVE",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-08-10_1.webp",
+          "label": "Thumbnail"
+        }
+      ],
+      "date": "11 August 2026",
+      "numberLabel": "Video Number",
+      "number": "1",
+      "runtime": "1:56:35",
+      "credits": [
+        "Creator – agent z",
+        "VTuber Model – kana_illus"
+      ],
+      "trivia": [
+        "This is the first public live stream agent z has done. They had done live streams prior, but only for agent z YouTube Memberships so the member-exclusive videos don't crowd the Videos tab on YouTube."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=9Vx7xsJj6LA"
+    }
+  ]
+}

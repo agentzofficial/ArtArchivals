@@ -1,0 +1,786 @@
+{
+  "storyArcs": {
+    "Power Trip": {
+      "name": "Power Trip",
+      "color": "#012CD7"
+    }
+  },
+
+  "splatoonAnimations": [
+    {
+      "id": "break-day",
+      "title": "Break Day",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-12-06_2.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-12-06_1.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-12-06_3.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-11-06_1.webp",
+          "label": "Teaser from the 6th of November 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-11-10_1.webp",
+          "label": "Teaser from the 10th of November 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-11-12_1.webp",
+          "label": "Teaser from the 12th of November 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-11-22_1.webp",
+          "label": "Teaser from the 22nd of November 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-11-28_1.webp",
+          "label": "Teaser from the 28th of November 2026"
+        }
+      ],
+      "date": "6 December 2026",
+      "numberLabel": "Episode",
+      "number": "30",
+      "runtime": "8:29",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+          "This episode was made admist several worsening health issues that agent z began experiencing during production that persisted past this episode's release to the point that it has caused this episode to be the last episode released in 2026.",
+          "Due to this being the last episode of 2026, this means that 2026 both started and ended with an episode focused on Agent 3 and Agent 8.",
+          "This episode is a slight inside joke in that agent z themselves are also a workaholic.",
+          "There is a scene where Agent 8 changes into several outfits, which are all references, such as to the default gear from Splatoon 1/2, Neo Octoling Gear, and the Splatoon 2 Octoling Girl amiibo gear.",
+          "Two outfits that Agent 8 wears are also references to other Splatoon animators.",
+          "Agent 3's outfit is specifically from the Splatoon 1 Squid amiibo."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=pXd32rA5VkI"
+    },
+    {
+      "id": "home-intruder",
+      "title": "Home Intruder",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-10-31_1.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-24_1.webp",
+          "label": "Teaser from the 24th of October 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-26_1.webp",
+          "label": "Teaser from the 26th of October 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-28_1.webp",
+          "label": "Teaser from the 28th of October 2026"
+        }
+      ],
+      "date": "31 October 2026",
+      "numberLabel": "Episode",
+      "number": "29",
+      "runtime": "11:08",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+          "This episode also featured a beginning advertisement of the agent z Art Contest 2026.",
+          "The coloring of this episode was given a particualar focus, with the episode featuring more red tones the longer the episode goes on.",
+          "The Ghost from <b>Power Outage (S1E12)</b> makes a return, with their last appearance being in <b>The Countdown (S1E17)</b> in 2025.",
+          "Suspiciously, all characters disappear off-camera, with the most direct scene being Neo Agent 3's, but they technically still disappeared off-camera.",
+          "Agent Z's phone having its SIM card missing heavily implies that it was removed by someone prior to the events of this episode.",
+          "Additionally, Agent Z's weapon, the Sploosh-o-matic, can be found in the bathroom for a few seconds at 8:29 to ensure she is unable to use it."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=Z_vCB6OBtjo"
+    },
+    {
+      "id": "pizza-time",
+      "title": "PIZZA TIME",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-10-17_2.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-17_1.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-17_3.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-03_1.webp",
+          "label": "Teaser from the 3rd of October 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-10_1.webp",
+          "label": "Teaser from the 10th of October 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-10-15_1.webp",
+          "label": "Teaser from the 15th of October 2026"
+        }
+      ],
+      "date": "17 October 2026",
+      "numberLabel": "Episode",
+      "number": "28",
+      "runtime": "8:03",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+          "This is the first Neo Agent 3 focused episode since <b>Heatwave (S1E23)</b>.",
+          "Agent Z and Agent X appear briefly in the pizza restaurant with a single drink, as seen in a teaser render. Their appearance is brief as they had more of a focus in the last few episodes and with the recent release of the <b>Power Trip Story Arc – Full Movie</b>.",
+          "Lil' Judd is seen using a knife from <b>Squid Game (S1E14), a direct reference to that episode.</b>",
+          "When Neo Agent 3 drives down the city, a bench can be seen as she passes a large amount of flat grass, a reference to a scene from <b>Truth or Dare (S1E25)</b>.",
+          "Neo Agent 3 accidentally enters the same Inkling's room seen in <b>Power Outage (S1E12)</b>."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=ityfN8uRv5o"
+    },
+    {
+      "id": "wordle",
+      "title": "WORDLE",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-09-01_1.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-08-15_1.webp",
+          "label": "Teaser from the 15th of August 2026."
+        },
+        {
+          "src": "/assets/imagesPreview/2026-08-21_1.webp",
+          "label": "Teaser from the 21st of August 2026"
+        }
+      ],
+      "date": "1 September 2026",
+      "numberLabel": "Episode",
+      "number": "27",
+      "runtime": "8:36",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+          "Each word suggested to be used by Agent X had a lot of thought put into HOW each Agent would know the words in English.",
+          "Agent 8 knows the word 'FERRY' due to her knowledge in transport and 'BYLAW' with knowledge of human societal history, while Agent 3 knows 'NYLON' due to her knowledge on human militaries.",
+          "'Cuttlegear box delivery' is a company first mentioned in <b>The Sewer Monster (S1E21)</b>.",
+          "'XYLOL' and 'XYLYL' are both real words that can be used in Wordle. However, as of December 2026, both words have yet to be the word answer for any day in Wordle.",
+          "'XYLYL' is also mathematically the worst word guess you can use in Wordle due to it featuring rare letters (X), repeat letters (YL), and no vowels."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=_TSzawB_eUw"
+    },
+    {
+      "id": "broken-console",
+      "title": "Broken Console",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-08-01_1.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-07-22_1.webp",
+          "label": "Teaser from the 22nd of July 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-07-29_1.webp",
+          "label": "Teaser from the 29th of July 2026"
+        }
+      ],
+      "date": "1 August 2026",
+      "numberLabel": "Episode",
+      "number": "26",
+      "runtime": "9:32",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+          "Agent Z watching a live stream earlier into the episode foreshadows the ending to the episode.",
+          "This is the third episode in 2026 to not feature Neo Agent 3, and the second to not feature any of the canon characters, including Agent 3 and Agent 8. The first episode was The Cockroach Incident."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=kl5YPtWJAhM"
+    },
+    {
+      "id": "truth-or-dare",
+      "title": "Truth or Dare",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-07-18_1.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-30_1.webp",
+          "label": "Teaser from the 30th of June 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-07-15_1.webp",
+          "label": "Teaser from the 15th of July 2026"
+        }
+      ],
+      "date": "18 July 2026",
+      "numberLabel": "Episode",
+      "number": "25",
+      "runtime": "9:11",
+      "credits": [
+        "Creator: agent z",
+        "Writing: Fan Submissions"
+      ],
+      "trivia": [
+        "A lot of scenes in this episode reference past episodes in the series, such as the same beach from Beach Episode appearing.",
+        "This is the first episode since Library Thief to not have multiple thumbnails tested. This is because the episode saw rapid growth under the current thumbnail that was intended on being temporary, but was chosen to stay as the thumbnail.",
+        "The current thumbnail was meant to be temporary to get the episode released on time.",
+        "This episode is the first episode to focus on Agent W, the computer entity, since their role in the Power Trip Story Arc back in Clash of the Agents, 2 years prior.",
+        "This is also the first episode to feature Fuzzy Octolings from Splatoon 3’s singleplayer campaign ‘Return of the Mammalians’."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=EspbDx8jCKo"
+    },
+    {
+      "id": "the-cockroach-incident",
+      "title": "The Cockroach Incident",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-07-04_1.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-07-04_2.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-07-04_3.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-27_1.webp",
+          "label": "Teaser from the 27th of June 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-07-02_1.webp",
+          "label": "Teaser from the 2nd of July 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-07-10_1.webp",
+          "label": "Promotional from the 10th of July 2026"
+        }
+      ],
+      "date": "4 July 2026",
+      "numberLabel": "Episode",
+      "number": "24",
+      "runtime": "10:05",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+        "This episode notably does not feature Agent 3, Agent 8, and Neo Agent 3, and is the first episode to not feature any of the three.",
+        "This is the first episode to be entirely located in Agent X’s house.",
+        "Octavio’s Headquarters makes its first apperance since Clash of the Agents, two years prior.",
+        "Likewise with The SPIDER, this episode is based on personal experiences with cockroaches by agent z."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=g0CO_RyelfU"
+    },
+    {
+      "id": "heatwave",
+      "title": "Heatwave",
+      "date": "20 June 2026",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-06-20_2.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-20_1.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-15_1.webp",
+          "label": "Teaser from the 15th of June 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-18_1.webp",
+          "label": "Teaser from the 18th of June 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-25_1.webp",
+          "label": "Promotional from the 25th of June 2026"
+        }
+      ],
+      "numberLabel": "Episode",
+      "number": "23",
+      "runtime": "9:43",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+        "This episode released only 2 weeks after Locked Out, being the second episode to be made in only 2 weeks since The Countdown.",
+        "This episode marks Deep Cut’s first appearance in 2026, having not appeared in an episode since Beach Episode."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=qQcTlvXorhs"
+    },
+    {
+      "id": "locked-out",
+      "title": "Locked Out",
+      "date": "6 June 2026",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-06-06_2.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-06_1.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-06_3.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-05-26_1.webp",
+          "label": "Teaser from the 26th of May 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-02_1.webp",
+          "label": "Teaser from the 2nd of June 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-06-08_1.webp",
+          "label": "Promotional from the 8th of June 2026"
+        }
+      ],
+      "numberLabel": "Episode",
+      "number": "22",
+      "runtime": "10:05",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+        "This is the first episode to release without any delays in 2026 and since The Countdown back on the 27th of December 2025.",
+        "Pearl hitting Neo Agent 3 with a kart is a reference to a tweet from Nintendo, stating that she has a kart. The tweet can be found <a href=\"https://x.com/NintendoAmerica/status/971098380926701568/\">here</a>.",
+        "An alternate thumbnail is visibly rushed as it was intended to be temporary until a better thumbnail could be made so the video would be released on time."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=HFom6dqvuFw"
+    },
+    {
+      "id": "the-sewer-monster",
+      "title": "The Sewer Monster",
+      "date": "3 May 2026",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-05-03_1.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-05-03_2.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-04-18_1.webp",
+          "label": "Teaser from the 18th of April 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-04-25_1.webp",
+          "label": "Teaser from the 25th of April 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-05-07_1.webp",
+          "label": "Promotional from the 5th of May 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-05-09_1.webp",
+          "label": "Promotional from the 9th of May 2026"
+        }
+      ],
+      "numberLabel": "Episode",
+      "number": "21",
+      "runtime": "10:15",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+        "This is the first episode to feature Agent X in the thumbnail since ‘Stories of the Agents’, back in September 2024, 581 days ago and excluding thumbnails from agent z YouTube Memberships.",
+        "This episode marks Off the Hook’s first appearance in 2026, leaving Deep Cut as the only idols that have yet to make an appearance in 2026."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=iiv3fbtraqM"
+    },
+    {
+      "id": "lost-phone",
+      "title": "Lost Phone",
+      "date": "11 April 2026",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-04-11_1.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-04-03_1.webp",
+          "label": "Teaser from the 3rd of April 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-04-10_1.webp",
+          "label": "Teaser from the 10th of April 2026"
+        }
+      ],
+      "numberLabel": "Episode",
+      "number": "20",
+      "runtime": "9:05",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+        "‘Lost Phone’ is the first Agent Z focused episode since ‘The Perfect Present’, 378 days prior.",
+        "The Eeltail Alley footage used in this video was filmed just before the Spring Fest 2026 Splatfest, and was the last instance of Eeltail Alley appearing in normal rotations before being locked behind Splatfest Turf War.",
+        "This video has the first instance of showing the cast playing a gamemode from the Splatoon Series in person in the main Splatoon Animation series, showing Agent Z, Agent 8 and Neo Agent 3 playing Splat Zones."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=8C_3uGwwvHw"
+    },
+    {
+      "id": "celebrity-crush",
+      "title": "Celebrity Crush",
+      "date": "9 March 2026",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-03-09_2.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-03-09_1.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-03-09_3.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-03-09_4.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-02-11_1.webp",
+          "label": "Teaser from the 11th of February 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-02-28_1.webp",
+          "label": "Teaser from the 28th of February 2026"
+        }
+      ],
+      "numberLabel": "Episode",
+      "number": "19",
+      "runtime": "11:48",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+        "The episode features so many references to Vocaloid songs that a seperate Retrospective exclusive to an agent z YouTube Membership made for the episode is longer than the episode itself, being about a full minute longer.",
+        "A teaser for the episode features a scene completely scrapped from the episode.",
+        "This episode marks Neo Agent 3’s first apperance in 2026, as well as Agent Z and Agent X’s through cameos.",
+        "The font changes for when Hatsune Miku herself talks, implying it is the real Hatsune Miku from a different universe as seen by other font changes such as in Enter SM64."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=awVr2eKUsnU"
+    },
+    {
+      "id": "cooking-together",
+      "title": "Cooking Together",
+      "date": "1 February 2026",
+      "series": "Splatoon Animations",
+      "image": [
+        {
+          "src": "/assets/imagesPreview/2026-02-01_2.webp",
+          "label": "Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-01-31_1.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-02-01_1.webp",
+          "label": "Alternate Thumbnail"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-01-27_1.webp",
+          "label": "Teaser from the 27th of January 2026"
+        },
+        {
+          "src": "/assets/imagesPreview/2026-02-08_1.webp",
+          "label": "Promotional from the 7th of February 2026"
+        }
+      ],
+      "numberLabel": "Episode",
+      "number": "18",
+      "runtime": "8:56",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "trivia": [
+        "This is the first episode to release in 2026.",
+        "The date '31st of January' appears on Agent 3's phone when it is being shown to Marie, referencing the episode's original release date until it was delayed by 2 days.",
+        "This episode was released a few hours sooner through agent z YouTube Memberships.",
+        "The company Agent 3 orders food from, 'DashEats', is a mix of the real-world companies 'DoorDash' and 'Uber Eats'."
+      ],
+      "youtube": "https://www.youtube.com/watch?v=-2YzUE0MSa4"
+    },
+    {
+      "id": "the-countdown",
+      "title": "The Countdown",
+      "image": "/assets/imagesPreview/2025-12-27_3.webp",
+      "date": "27 December 2025",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "17",
+      "runtime": "11:07",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=J0zwiRQ8ya4"
+    },
+    {
+      "id": "enter-sm64",
+      "title": "Enter SM64",
+      "image": "/assets/imagesPreview/2025-12-13_3.webp",
+      "date": "14 December 2025",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "16",
+      "runtime": "17:54",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=brGUsuv1I1s"
+    },
+    {
+      "id": "library-thief",
+      "title": "Library Thief",
+      "image": "/assets/imagesPreview/2025-10-5_1.webp",
+      "date": "5 October 2025",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "15",
+      "runtime": "12:00",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=xTNjCs4_zI4"
+    },
+    {
+      "id": "squid-game",
+      "title": "Squid Game",
+      "image": "/assets/imagesPreview/2025-8-3_3.webp",
+      "date": "3 August 2025",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "14",
+      "runtime": "21:58",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=NvyVihmYgUQ"
+    },
+    {
+      "id": "beach-episode",
+      "title": "Beach Episode",
+      "image": "/assets/imagesPreview/2025-6-22_1.webp",
+      "date": "22 June 2025",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "13",
+      "runtime": "11:11",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=hpOsv4pggI0"
+    },
+    {
+      "id": "power-outage",
+      "title": "Power Outage",
+      "image": "/assets/imagesPreview/2025-5-4_3.webp",
+      "date": "4 May 2025",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "12",
+      "runtime": "11:55",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=49dSCYKFWrs"
+    },
+    {
+      "id": "the-perfect-present",
+      "title": "The Perfect Present",
+      "image": "/assets/imagesPreview/2025-3-30_1.webp",
+      "date": "30 March 2025",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "11",
+      "runtime": "16:17",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=imgsVH0YLq0"
+    },
+    {
+      "id": "hospital-buddies",
+      "title": "Hospital Buddies",
+      "image": "/assets/imagesPreview/2024-12-8_1.webp",
+      "date": "8 December 2024",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "10",
+      "runtime": "10:25",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=roy0q_9KsvM"
+    },
+    {
+      "id": "stories-of-the-agents",
+      "title": "Stories of the Agents",
+      "image": "/assets/imagesPreview/2024-9-30_1.webp",
+      "date": "30 September 2024",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "9",
+      "runtime": "36:01",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=oplZMaVj8nw"
+    },
+    {
+      "id": "battle-of-inkopolis-square",
+      "title": "Battle of Inkopolis Square",
+      "image": "/assets/imagesPreview/2024-9-1_1.webp",
+      "date": "1 September 2024",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "8",
+      "runtime": "28:42",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=vCPQUnzhZ2U"
+    },
+    {
+      "id": "clash-of-the-agents",
+      "title": "Clash of the Agents",
+      "image": "/assets/imagesPreview/2024-5-19_1.webp",
+      "date": "19 May 2024",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "7",
+      "runtime": "15:57",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=zTKKB61O2KU"
+    },
+    {
+      "id": "price-for-power",
+      "title": "Price for Power",
+      "image": "/assets/imagesPreview/2024-4-7_3.webp",
+      "date": "7 April 2024",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "6",
+      "runtime": "11:32",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=-MUrCSK55fM"
+    },
+    {
+      "id": "agents-infiltrating-mission",
+      "title": "Agent's Infiltrating Mission",
+      "image": "/assets/imagesPreview/2024-2-11_1.webp",
+      "date": "11 February 2024",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "5",
+      "runtime": "15:01",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=SM7YouIiM80"
+    },
+    {
+      "id": "fireworks-festival",
+      "title": "Fireworks Festival",
+      "image": "/assets/imagesPreview/2023-12-31_2.webp",
+      "date": "31 December 2023",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "4",
+      "runtime": "14:00",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=3PIn1G4K-Y4"
+    },
+    {
+      "id": "doors",
+      "title": "DOORS",
+      "image": "/assets/imagesPreview/2023-12-3_1.webp",
+      "date": "3 December 2023",
+      "series": "Splatoon Animations",
+      "numberLabel": "Episode",
+      "number": "3",
+      "runtime": "12:15",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=L4iqBANtRAE"
+    },
+    {
+      "id": "the-spider",
+      "title": "The SPIDER",
+      "image": "/assets/imagesPreview/2023-10-30_1.webp",
+      "date": "30 October 2023",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "2",
+      "runtime": "10:28",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=icRnvux1kRI"
+    },
+    {
+      "id": "agent-x-tries-your-weapons",
+      "title": "Agent X Tries YOUR Weapons",
+      "image": "/assets/imagesPreview/2023-9-10_1.webp",
+      "date": "10 September 2023",
+      "series": "Splatoon Animations",
+      "storyArc": "Power Trip",
+      "numberLabel": "Episode",
+      "number": "1",
+      "runtime": "7:15",
+      "credits": [
+        "Creator: agent z"
+      ],
+      "youtube": "https://www.youtube.com/watch?v=JiepRDhzpe0"
+    }
+  ]
+}
