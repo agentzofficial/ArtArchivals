@@ -1,331 +1,564 @@
-<script>
-fetch("/assets/data/about.json")
-  .then(res => res.json())
-  .then(data => {
+<div id="episode-modal-overlay" class="episode-modal-overlay hidden">
+  <div class="episode-modal">
+    <div id="episode-modal-story-arc" class="episode-modal-story-arc"></div>
+    <button class="episode-modal-close" aria-label="Close">×</button>
 
-    /* SPLATOON ANIMATIONS */
-    const splatoon = document.getElementById("splatoon-animations-gallery");
+    <div class="episode-modal-header">
+      <h2 id="episode-modal-title"></h2>
+      <div id="episode-modal-series"></div>
+    </div>
+
+    <div class="episode-modal-content">
+
+      <div class="episode-modal-gallery">
+
+        <div class="episode-image-viewer">
+          <img id="episode-modal-image" src="" alt="">
+        </div>
+
+        <div class="episode-image-label" id="episode-image-label"></div>
+
+        <div class="episode-thumbnail-area">
+
+          <button
+            class="episode-thumbnail-arrow"
+            id="episode-image-prev"
+            aria-label="Previous image"
+          >‹</button>
+
+          <div
+            class="episode-thumbnail-scroll"
+            id="episode-thumbnail-scroll"
+          >
+            <div
+              class="episode-thumbnail-track"
+              id="episode-thumbnail-track"
+            ></div>
+          </div>
+
+          <button
+            class="episode-thumbnail-arrow"
+            id="episode-image-next"
+            aria-label="Next image"
+          >›</button>
+
+        </div>
+
+      </div>
+
+      <div class="episode-modal-info">
+
+        <div class="episode-info-item">
+          <span class="episode-info-label">Release date</span>
+          <strong id="episode-modal-date"></strong>
+        </div>
+
+        <div class="episode-info-item">
+          <span
+            class="episode-info-label"
+            id="episode-modal-number-label"
+          ></span>
+          <strong id="episode-modal-number"></strong>
+        </div>
+
+        <div class="episode-info-item">
+          <span class="episode-info-label">Runtime</span>
+          <strong id="episode-modal-runtime"></strong>
+        </div>
+
+        <div class="episode-info-item">
+          <span class="episode-info-label">Credits</span>
+          <div id="episode-modal-credits"></div>
+        </div>
+
+        <div class="episode-info-item">
+          <span class="episode-info-label">Trivia</span>
+          <div id="episode-modal-trivia"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="episode-modal-footer">
+
+      <button
+        id="episode-modal-previous"
+        class="episode-footer-nav"
+        disabled
+      >‹ Previous</button>
+
+      <a
+        id="episode-modal-youtube"
+        class="episode-youtube-button"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Watch on YouTube</a>
+
+      <button
+        id="episode-modal-next"
+        class="episode-footer-nav"
+        disabled
+      >Next ›</button>
+
+    </div>
+
+  </div>
+</div>
+
+<script>
+  Promise.all([
+    fetch("/assets/data/splatoonanimations.json").then(res => {
+      if (!res.ok) {
+        throw new Error(`Failed to load splatoonanimations.json: ${res.status}`);
+      }
+      return res.json();
+    }),
+
+    fetch("/assets/data/agentzlive.json").then(res => {
+      if (!res.ok) {
+        throw new Error(`Failed to load agentzlive.json: ${res.status}`);
+      }
+      return res.json();
+    })
+  ])
+  .then(([splatoonData, liveData]) => {
+
+    /* =========================
+      BUILD EPISODE CARDS
+      ========================= */
+
+    const splatoon =
+      document.getElementById("splatoon-animations-gallery");
+
+    const live =
+      document.getElementById("agentzlive-gallery");
+
+    const all =
+      splatoonData.splatoonAnimations || [];
+
+    const liveAll =
+      liveData.agentzlive || [];
+
     if (splatoon) {
-      data.splatoonAnimations.forEach(item => {
-        splatoon.innerHTML += `
-          <a href="/about/${item.id}/" class="gallery-item">
-            <img src="${item.image}" alt="${item.title}">
-            <div class="gallery-text">
-              <strong>${item.title}</strong>
-              <span>${item.date}</span>
-            </div>
-          </a>
+      splatoon.innerHTML = "";
+
+      all.forEach((item, index) => {
+        const thumbnail = Array.isArray(item.image)
+          ? item.image[0]?.src
+          : item.image;
+
+        const card = document.createElement("div");
+
+        card.className = "about-episode-card";
+        card.dataset.id = item.id;
+
+        card.innerHTML = `
+          <div
+            class="about-story-arc-header"
+            style="${item.storyArc
+              ? `background-color: ${item.storyArcColor || "#012CD7"};`
+              : ""}"
+          >${item.storyArc
+            ? `Story Arc – ${item.storyArc}`
+            : ""}</div>
+
+          <img
+            src="${thumbnail || ""}"
+            alt="${item.title || ""}"
+          >
+
+          <div class="about-episode-title">
+            ${item.title || ""}
+          </div>
+
+          <div class="about-episode-date">
+            ${item.date || ""}
+          </div>
         `;
+
+        card.addEventListener("click", () => {
+          openEpisode(index, all);
+        });
+
+        splatoon.appendChild(card);
+      });
+    }
+    /* =========================
+       BUILD AGENT Z LIVE CARDS
+       ========================= */
+
+    if (live) {
+      live.innerHTML = "";
+
+      liveAll.forEach((item, index) => {
+        const thumbnail = Array.isArray(item.image)
+          ? item.image[0]?.src
+          : item.image;
+
+        const card = document.createElement("div");
+
+        card.className = "about-episode-card";
+        card.dataset.liveId = item.id;
+
+        card.innerHTML = `
+          <img
+            src="${thumbnail || ""}"
+            alt="${item.title || ""}"
+          >
+
+          <div class="about-episode-title">
+            ${item.title || ""}
+          </div>
+
+          <div class="about-episode-date">
+            ${item.date || ""}
+          </div>
+        `;
+
+        card.addEventListener("click", () => {
+          openEpisode(index, liveAll);
+        });
+
+        live.appendChild(card);
       });
     }
 
-    /* STORY ARCS */
-    const arcs = document.getElementById("story-arcs-gallery");
-    if (arcs) {
-      data.storyArcs.forEach(item => {
-        arcs.innerHTML += `
-          <a href="/about/${item.id}/" class="gallery-item portrait">
-            <img src="${item.image}" alt="${item.title}">
-            <div class="gallery-text">
-              <strong>${item.title}</strong>
-            </div>
-          </a>
-        `;
-      });
+    /* =========================
+       MODAL ELEMENTS
+       ========================= */
+
+    const overlay = document.getElementById("episode-modal-overlay");
+    const modal = document.querySelector(".episode-modal");
+
+    if (!overlay || !modal) {
+      console.error("Episode modal elements not found.");
+      return;
     }
 
-    /* SPLATSHORTS */
-    const shorts = document.getElementById("splatshorts-grid");
-    if (shorts) {
-      data.splatshorts.forEach(item => {
-        shorts.innerHTML += `
-          <a href="/about/${item.id}/" class="gallery-item square">
-            <img src="${item.image}" alt="${item.title}">
-            <div class="gallery-text">
-              <strong>${item.title}</strong>
-            </div>
-          </a>
-        `;
-      });
-    }
+    const title = document.getElementById("episode-modal-title");
+    const series = document.getElementById("episode-modal-series");
+    const storyArc = document.getElementById("episode-modal-story-arc");
+    const image = document.getElementById("episode-modal-image");
+    const imageLabel = document.getElementById("episode-image-label");
+    const date = document.getElementById("episode-modal-date");
+    const numberLabel = document.getElementById("episode-modal-number-label");
+    const number = document.getElementById("episode-modal-number");
+    const runtime = document.getElementById("episode-modal-runtime");
+    const credits = document.getElementById("episode-modal-credits");
+    const trivia = document.getElementById("episode-modal-trivia");
+    const youtube = document.getElementById("episode-modal-youtube");
 
-  })
-  .catch(err => console.error("about.json load failed:", err));
-</script>
 
-<script>
-fetch("/assets/data/about.json")
-  .then(res => res.json())
-  .then(data => {
-    const pathParts = window.location.pathname.split("/").filter(Boolean);
-    const id = pathParts[pathParts.length - 1];
-    if (!id) return;
+    const imagePrev = document.getElementById("episode-image-prev");
+    const imageNext = document.getElementById("episode-image-next");
+    
+    const thumbnailScroll = document.getElementById("episode-thumbnail-scroll");
+    const thumbnailTrack = document.getElementById("episode-thumbnail-track");
 
-    const all = [
-      ...(data.splatoonAnimations || []),
-      ...(data.storyArcs || []),
-      ...(data.splatshorts || [])
-    ];
+    const previousBottom = document.getElementById("episode-modal-previous");
+    const nextBottom = document.getElementById("episode-modal-next");
 
-    const info = all.find(item => item.id === id);
-    if (!info) return;
+    const closeButton = document.querySelector(".episode-modal-close");
 
-    const episodeNum = Number(info.episode);
-    let episodeGuideHTML = "";
+    let currentIndex = -1;
+    let currentImageIndex = 0;
+    let currentImages = [];
 
-    if (!isNaN(episodeNum) && info.series) {
-      const sameSeries = all
-        .filter(item => item.series === info.series && item.episode)
-        .sort((a, b) => Number(a.episode) - Number(b.episode));
 
-      const prev = sameSeries.find(e => Number(e.episode) === episodeNum - 1);
-      const next = sameSeries.find(e => Number(e.episode) === episodeNum + 1);
+    /* =========================
+       IMAGE HANDLING
+       ========================= */
 
-      if (prev || next) {
-        episodeGuideHTML = `
-          <tr>
-            <td colspan="2">
-              <div class="episode-guide-title">
-                Episode Guide
-                <div class="episode-guide-divider"></div>
-              </div>
-            </td>
-          </tr>
-          <tr>
-            <td colspan="2">
-              <div class="episode-guide ${!(prev && next) ? "single" : ""}">
+    function getImageArray(item) {
+      if (!item.image) return [];
 
-                ${prev ? `
-                  <a class="episode-guide-item" href="/about/${prev.id}/">
-                    <span class="episode-guide-label">Previous</span>
-                    <span class="episode-guide-name">${prev.title}</span>
-                  </a>
-                ` : ""}
-
-                ${prev && next ? `<div class="episode-guide-separator"></div>` : ""}
-
-                ${next ? `
-                  <a class="episode-guide-item" href="/about/${next.id}/">
-                    <span class="episode-guide-label">Next</span>
-                    <span class="episode-guide-name">${next.title}</span>
-                  </a>
-                ` : ""}
-
-              </div>
-            </td>
-          </tr>
-        `;
+      if (Array.isArray(item.image)) {
+        return item.image;
       }
-    }
 
-    document.getElementById("infobox").innerHTML = `
-      <div class="infobox-title">${info.title}</div>
-      <img src="${info.image}" alt="${info.title}">
-      <table>
-        ${info.date ? `<tr><th>Released</th><td>${info.date}</td></tr>` : ""}
-        ${info.series ? `<tr><th>Series</th><td>${info.series}</td></tr>` : ""}
-        ${info.episode ? `<tr><th>Episode No.</th><td>${info.episode}</td></tr>` : ""}
-        ${episodeGuideHTML}
-      </table>
-    `;
-  })
-  .catch(err => console.error("Infobox load failed:", err));
-</script>
-
-
-<script>
-let activeGallery = null;
-
-document.querySelectorAll(
-  "#splatoon-animations-gallery, #story-arcs-gallery, #splatshorts-grid"
-).forEach(gallery => {
-  gallery.addEventListener("mouseenter", () => {
-    activeGallery = gallery;
-  });
-
-  gallery.addEventListener("mouseleave", () => {
-    activeGallery = null;
-  });
-});
-
-document.addEventListener("keydown", e => {
-  if (!activeGallery) return;
-
-  const scrollAmount = 320;
-
-  if (e.key === "ArrowRight") {
-    activeGallery.scrollBy({
-      left: scrollAmount,
-      behavior: "smooth"
-    });
-  }
-
-  if (e.key === "ArrowLeft") {
-    activeGallery.scrollBy({
-      left: -scrollAmount,
-      behavior: "smooth"
-    });
-  }
-});
-
-document.querySelectorAll(".gallery-arrow").forEach(button => {
-  button.addEventListener("click", () => {
-    const targetId = button.dataset.target;
-    const gallery = document.getElementById(targetId);
-    if (!gallery) return;
-
-    const scrollAmount = 320;
-    const isLeft = button.classList.contains("left");
-
-    gallery.scrollBy({
-      left: isLeft ? -scrollAmount : scrollAmount,
-      behavior: "smooth"
-    });
-  });
-});
-</script>
-
-<script>
-(function() {
-  document.addEventListener('DOMContentLoaded', async () => {
-    const zoomModal = document.getElementById('zoomModal');
-    const zoomOverlay = document.querySelector('.zoom-overlay');
-    const zoomContent = document.querySelector('.zoom-content');
-    const zoomImage = document.getElementById('zoomImage');
-    const zoomTitle = document.getElementById('zoomTitle');
-    const zoomCredit = document.getElementById('zoomCredit');
-    const imageContainer = document.querySelector('.zoom-image-container');
-
-    if (!zoomModal || !zoomOverlay || !zoomContent || !zoomImage || !imageContainer) return;
-
-    let scale = 1, minScale = 1, maxScale = 6;
-    let posX = 0, posY = 0, dragging = false, lastX = 0, lastY = 0;
-    let touchStartDist = 0, touchMid = null;
-
-    const applyTransform = () => {
-      zoomImage.style.transform = `translate(calc(-50% + ${posX}px), calc(-50% + ${posY}px)) scale(${scale})`;
-    };
-
-    const closeModal = () => {
-      zoomModal.classList.remove('open');
-      scale = minScale; posX = 0; posY = 0;
-      applyTransform();
-    };
-
-    zoomModal.addEventListener('click', e => {
-      if (!zoomModal.classList.contains('open')) return;
-      if (!zoomContent.contains(e.target)) closeModal();
-    });
-    window.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
-
-    const response = await fetch('/assets/data/images.json');
-    const images = await response.json();
-
-    document.querySelectorAll('.zoom-trigger').forEach(el => {
-      el.addEventListener('click', () => {
-        const id = el.dataset.id;
-        const data = images.find(img => img.id === id);
-        if (!data) return;
-
-        zoomTitle.textContent = data.title || '';
-        zoomCredit.innerHTML = data.credit || '';
-        zoomImage.src = data.src || '';
-
-        zoomImage.onload = () => {
-          const rect = imageContainer.getBoundingClientRect();
-          const fitScale = Math.min(rect.width / zoomImage.naturalWidth, rect.height / zoomImage.naturalHeight);
-          minScale = fitScale;
-          scale = fitScale;
-          posX = 0; posY = 0;
-          applyTransform();
-        };
-
-        zoomModal.classList.add('open');
-      });
-    });
-
-    imageContainer.addEventListener('mousedown', e => {
-      if (!zoomModal.classList.contains('open')) return;
-      dragging = true; lastX = e.clientX; lastY = e.clientY;
-      imageContainer.style.cursor = 'grabbing';
-    });
-
-    window.addEventListener('mouseup', () => {
-      dragging = false; imageContainer.style.cursor = 'grab';
-    });
-
-    window.addEventListener('mousemove', e => {
-      if (!dragging) return;
-      const dx = e.clientX - lastX;
-      const dy = e.clientY - lastY;
-      lastX = e.clientX; lastY = e.clientY;
-      posX += dx; posY += dy;
-      applyTransform();
-    });
-
-    zoomModal.addEventListener('wheel', e => {
-      if (!zoomModal.classList.contains('open')) return;
-      e.preventDefault();
-
-      const delta = -e.deltaY || -e.wheelDelta;
-      const factor = 1 + delta * 0.0015;
-      const prevScale = scale;
-      scale = Math.min(maxScale, Math.max(minScale, scale * factor));
-
-      const rect = imageContainer.getBoundingClientRect();
-      const cx = e.clientX - rect.left - rect.width / 2;
-      const cy = e.clientY - rect.top - rect.height / 2;
-      const sDelta = scale - prevScale;
-      posX -= cx * sDelta / scale;
-      posY -= cy * sDelta / scale;
-
-      applyTransform();
-    }, { passive: false });
-
-    // Touch events
-    imageContainer.addEventListener('touchstart', e => {
-      if (!zoomModal.classList.contains('open')) return;
-      if (e.touches.length === 1) {
-        dragging = true;
-        lastX = e.touches[0].clientX;
-        lastY = e.touches[0].clientY;
-      } else if (e.touches.length === 2) {
-        dragging = false;
-        const [a, b] = e.touches;
-        touchStartDist = Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY);
-        touchMid = { x: (a.clientX + b.clientX) / 2, y: (a.clientY + b.clientY) / 2 };
-      }
-    }, { passive: true });
-
-    imageContainer.addEventListener('touchmove', e => {
-      if (!zoomModal.classList.contains('open')) return;
-      if (e.touches.length === 1 && dragging) {
-        const t = e.touches[0];
-        const dx = t.clientX - lastX;
-        const dy = t.clientY - lastY;
-        lastX = t.clientX; lastY = t.clientY;
-        posX += dx; posY += dy;
-        applyTransform();
-      } else if (e.touches.length === 2) {
-        const [a, b] = e.touches;
-        const dist = Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY);
-        if (touchStartDist > 0) {
-          const factor = dist / touchStartDist;
-          const prevScale = scale;
-          scale = Math.min(maxScale, Math.max(minScale, scale * factor));
-
-          const rect = imageContainer.getBoundingClientRect();
-          const cx = touchMid.x - rect.left - rect.width / 2;
-          const cy = touchMid.y - rect.top - rect.height / 2;
-          const sDelta = scale - prevScale;
-          posX -= cx * sDelta / scale;
-          posY -= cy * sDelta / scale;
-          applyTransform();
+      return [
+        {
+          src: item.image,
+          label: "Thumbnail"
         }
-        touchStartDist = dist;
+      ];
+    }
+
+    function showImage(index) {
+      if (!currentImages.length) {
+        image.removeAttribute("src");
+        imageLabel.textContent = "";
+        imagePrev.disabled = true;
+        imageNext.disabled = true;
+        thumbnailTrack.innerHTML = "";
+        return;
       }
-      e.preventDefault();
-    }, { passive: false });
+      currentImageIndex = Math.max(
+        0,
+        Math.min(index, currentImages.length - 1)
+      );
+      const current = currentImages[currentImageIndex];
+
+      image.src = current.src;
+      image.alt = current.label || "";
+      imageLabel.textContent = current.label || "";
+      imagePrev.disabled = currentImageIndex === 0;
+      imageNext.disabled =
+        currentImageIndex === currentImages.length - 1;
+
+      const thumbnails = thumbnailTrack.querySelectorAll(
+        ".episode-thumbnail"
+      );
+      thumbnails.forEach((thumbnail, i) => {
+        thumbnail.classList.toggle(
+          "active",
+          i === currentImageIndex
+        );
+      });
+      const activeThumbnail = thumbnails[currentImageIndex];
+      if (activeThumbnail) {
+        activeThumbnail.scrollIntoView({
+          behavior: "smooth",
+          block: "nearest",
+          inline: "center"
+        });
+      }
+    }
+
+    function buildThumbnails() {
+      thumbnailTrack.innerHTML = "";
+
+      currentImages.forEach((item, index) => {
+        const thumbnail = document.createElement("button");
+
+        thumbnail.className = "episode-thumbnail";
+        thumbnail.type = "button";
+        thumbnail.setAttribute(
+          "aria-label",
+          item.label || `Image ${index + 1}`
+        );
+
+        thumbnail.innerHTML = `
+          <img
+            src="${item.src}"
+            alt="${item.label || ""}"
+          >
+        `;
+
+        thumbnail.addEventListener("click", () => {
+          showImage(index);
+        });
+
+        thumbnailTrack.appendChild(thumbnail);
+      });
+    }
+
+
+    /* =========================
+       LIST HANDLING
+       ========================= */
+
+    function formatList(container, items) {
+      container.innerHTML = "";
+
+      if (!Array.isArray(items) || items.length === 0) {
+        container.textContent = "—";
+        return;
+      }
+
+      items.forEach(text => {
+        const div = document.createElement("div");
+        div.innerHTML = text;
+        container.appendChild(div);
+      });
+    }
+
+
+    /* =========================
+      EPISODE NAVIGATION
+      ========================= */
+
+    let currentSeries = all;
+
+    function updateNavigation() {
+      previousBottom.disabled = currentIndex <= 0;
+      nextBottom.disabled = currentIndex >= currentSeries.length - 1;
+    }
+
+    function openEpisode(index, seriesData = currentSeries) {
+      if (index < 0 || index >= seriesData.length) return;
+
+      currentSeries = seriesData;
+      currentIndex = index;
+
+      const item = currentSeries[currentIndex];
+
+      title.textContent = item.title || "";
+      series.textContent = item.series || "";
+
+      const modalStoryArc = document.getElementById("episode-modal-story-arc");
+
+      if (item.storyArc) {
+        modalStoryArc.textContent = `Story Arc – ${item.storyArc}`;
+        modalStoryArc.style.backgroundColor =
+          item.storyArcColor || "#012CD7";
+        modalStoryArc.style.display = "flex";
+      } else {
+        modalStoryArc.textContent = "";
+        modalStoryArc.style.backgroundColor = "";
+        modalStoryArc.style.display = "none";
+      }
+
+      date.textContent = item.date || "—";
+      numberLabel.textContent = item.numberLabel || "";
+      number.textContent = item.number || "—";
+      runtime.textContent = item.runtime || "—";
+
+      formatList(credits, item.credits);
+      formatList(trivia, item.trivia);
+
+      currentImages = getImageArray(item);
+      currentImageIndex = 0;
+
+      buildThumbnails();
+      showImage(0);
+
+      if (item.youtube) {
+        youtube.href = item.youtube;
+        youtube.style.display = "inline-flex";
+      } else {
+        youtube.removeAttribute("href");
+        youtube.style.display = "none";
+      }
+
+      updateNavigation();
+
+      overlay.classList.remove("hidden");
+      lockNavForEpisode(true);
+    }
+
+    function closeEpisode() {
+      overlay.classList.add("hidden");
+      lockNavForEpisode(false);
+    }
+
+    function lockNavForEpisode(isOpen) {
+      const nav = document.querySelector(".new-desktop-nav");
+      const panel = document.getElementById("navPanel");
+      const button = document.getElementById("navToggle");
+
+      if (isOpen) {
+        document.body.classList.add("episode-modal-open");
+
+        nav.classList.add("nav-hidden");
+        panel.classList.remove("open");
+        button.textContent = "Navigate ▾";
+      } else {
+        document.body.classList.remove("episode-modal-open");
+        nav.classList.remove("nav-hidden");
+      }
+    }
+
+    window.addEventListener("scroll", () => {
+      if (!document.body.classList.contains("episode-modal-open")) return;
+
+      const nav = document.querySelector(".new-desktop-nav");
+
+      if (nav) {
+        nav.classList.add("nav-hidden");
+      }
+    });
+
+    /* =========================
+       IMAGE BUTTONS
+       ========================= */
+
+    imagePrev.addEventListener("click", () => {
+      if (currentImageIndex > 0) {
+        showImage(currentImageIndex - 1);
+      }
+    });
+
+    imageNext.addEventListener("click", () => {
+      if (currentImageIndex < currentImages.length - 1) {
+        showImage(currentImageIndex + 1);
+      }
+    });
+
+
+    /* =========================
+       PREVIOUS / NEXT EPISODE
+       ========================= */
+
+    previousBottom.addEventListener("click", () => {
+      if (currentIndex > 0) {
+        openEpisode(currentIndex - 1, currentSeries);
+      }
+    });
+
+    nextBottom.addEventListener("click", () => {
+      if (currentIndex < currentSeries.length - 1) {
+        openEpisode(currentIndex + 1, currentSeries);
+      }
+    });
+
+
+    /* =========================
+       CLOSE BUTTON
+       ========================= */
+
+    closeButton.addEventListener("click", closeEpisode);
+
+    overlay.addEventListener("click", e => {
+      if (e.target === overlay) {
+        closeEpisode();
+      }
+    });
+
+
+    /* =========================
+       KEYBOARD CONTROLS
+       ========================= */
+
+    document.addEventListener("keydown", e => {
+
+      if (overlay.classList.contains("hidden")) return;
+
+      if (e.key === "Escape") {
+        closeEpisode();
+        return;
+      }
+
+      if (e.key === "ArrowLeft" || e.key.toLowerCase() === "a") {
+        if (currentIndex > 0) {
+          openEpisode(currentIndex - 1);
+        }
+      }
+
+      if (e.key === "ArrowRight" || e.key.toLowerCase() === "d") {
+        if (currentIndex < all.length - 1) {
+          openEpisode(currentIndex + 1);
+        }
+      }
+
+      if (e.key.toLowerCase() === "w") {
+        if (currentImageIndex > 0) {
+          showImage(currentImageIndex - 1);
+        }
+      }
+
+      if (e.key.toLowerCase() === "s") {
+        if (currentImageIndex < currentImages.length - 1) {
+          showImage(currentImageIndex + 1);
+        }
+      }
+
+    });
+
+  })
+  .catch(err => {
+    console.error("ABOUT PAGE ERROR:", err);
   });
-})();
 </script>

@@ -37,31 +37,19 @@ page_type: about
 
 <section class="about-section">
   <h2 class="about-section-title">Splatoon Animations</h2>
-  <div class="gallery-wrapper">
-    <button class="gallery-arrow left" data-target="splatoon-animations-gallery">‹</button>
-    <div class="gallery-track" id="splatoon-animations-gallery"></div>
-    <button class="gallery-arrow right" data-target="splatoon-animations-gallery">›</button>
-  </div>
+  <div
+    class="about-episode-grid"
+    id="splatoon-animations-gallery"
+  ></div>
 </section>
 
-<!-- work in progress (story arcs)>
+<!-- work in progress (agent z LIVE)>
 <section class="about-section">
-  <h2 class="about-section-title">Story Arcs</h2>
-  <div class="gallery-wrapper">
-    <button class="gallery-arrow left" data-target="story-arcs-gallery">‹</button>
-    <div class="gallery-track vertical" id="story-arcs-gallery"></div>
-    <button class="gallery-arrow right" data-target="story-arcs-gallery">›</button>
-  </div>
-</section>
-<!-->
-
-<!-- work in progress (splatshorts)>
-<section class="about-section">
-  <h2 class="about-section-title">Splatshorts</h2>
-  <div class="square-grid" id="splatshorts-grid"></div>
-  <a href="/about/splatshorts/" class="about-more-button">
-    More info on Splatshorts
-  </a>
+  <h2 class="about-section-title">agent z LIVE</h2>
+  <div
+    class="about-episode-grid"
+    id="agentzlive-gallery"
+  ></div>
 </section>
 <!-->
 
